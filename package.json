@@ -1,0 +1,14 @@
+{
+  "name": "chanddari-bot",
+  "version": "1.0.0",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "express": "^4.19.2",
+    "body-parser": "^1.20.2",
+    "pocketbase": "^0.21.1"
+  }
+}
